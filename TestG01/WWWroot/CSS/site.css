@@ -1,0 +1,185 @@
+﻿/* =========================
+   site.css — Main project styles
+   Put this file in: wwwroot/css/site.css
+   ========================= */
+
+:root {
+    --brand: #0d6efd; /* primary blue */
+    --accent: #ffc107; /* warning / gold */
+    --muted-bg: #f6f8fb; /* page background */
+    --card-radius: 12px;
+    --max-width: 1100px;
+}
+
+/* Reset / base */
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--muted-bg);
+    color: #222;
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* NAV bar tweaks */
+.navbar {
+    background: #fff;
+}
+
+    .navbar .navbar-brand {
+        font-weight: 700;
+        letter-spacing: .2px;
+    }
+
+.nav-cta {
+    border-radius: 8px;
+}
+
+/* HERO (generic) */
+.hero {
+    padding: 80px 20px;
+    text-align: center;
+    border-radius: var(--card-radius);
+    margin: 30px auto;
+    max-width: var(--max-width);
+    box-shadow: 0 10px 30px rgba(13,110,253,0.06);
+}
+
+    .hero h1 {
+        font-size: 42px;
+        margin-bottom: 10px;
+        line-height: 1.05;
+    }
+
+    .hero p.lead {
+        font-size: 18px;
+        opacity: .95;
+        margin-bottom: 0;
+    }
+
+/* HERO variants */
+.hero-primary {
+    background: linear-gradient(135deg, var(--brand), #0b5ed7);
+    color: #fff;
+}
+
+.hero-warning {
+    background: linear-gradient(135deg, var(--accent), #ffb000);
+    color: #fff;
+}
+
+/* Image hero helper (use inline style to set background-image) */
+.hero-image {
+    position: relative;
+    color: #fff;
+    overflow: hidden;
+    border-radius: var(--card-radius);
+    margin-top: 18px;
+}
+
+    .hero-image .overlay {
+        position: absolute;
+        inset: 0;
+        background: rgba(0,0,0,0.35);
+    }
+
+    .hero-image .content {
+        position: relative;
+        z-index: 2;
+        padding: 60px 20px;
+    }
+
+/* Content card that overlaps hero */
+.content-card {
+    background: #fff;
+    padding: 32px;
+    margin: -40px auto 30px;
+    max-width: var(--max-width);
+    border-radius: var(--card-radius);
+    box-shadow: 0 12px 30px rgba(18,38,63,0.06);
+}
+
+/* Cards / images / team */
+.card-img-top {
+    border-top-left-radius: calc(var(--card-radius) - 4px);
+    border-top-right-radius: calc(var(--card-radius) - 4px);
+}
+
+.img-rounded {
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+.team-photo {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+/* Footer */
+footer {
+    background: #fff;
+    padding: 18px 0;
+    border-top: 1px solid rgba(0,0,0,0.04);
+}
+
+.footer-small {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Utilities (custom extras used in our templates) */
+.centered {
+    text-align: center;
+}
+
+.mt-4 {
+    margin-top: 1.5rem;
+}
+
+.mb-4 {
+    margin-bottom: 1.5rem;
+}
+
+/* Custom spacing bigger than bootstrap-5 */
+.mt-6 {
+    margin-top: 6rem;
+}
+/* if you used mt-6 earlier */
+.p-6 {
+    padding: 3.5rem;
+}
+/* custom big padding (approx) */
+
+/* Custom width helper (w-75 exists in bootstrap, this is 80%) */
+.w-80 {
+    width: 80% !important;
+    max-width: 1200px;
+}
+
+/* Small responsive tweaks */
+@media (max-width: 768px) {
+    .hero {
+        padding: 40px 12px;
+    }
+
+        .hero h1 {
+            font-size: 28px;
+        }
+
+    .content-card {
+        margin-top: 10px;
+        padding: 20px;
+    }
+
+    .w-80 {
+        width: 95% !important;
+    }
+}
